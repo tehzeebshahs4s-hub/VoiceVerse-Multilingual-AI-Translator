@@ -1,0 +1,9 @@
+[build]
+  command = "echo 'No build step - static site'"
+  publish = "frontend"
+
+[[redirects]]
+  # SPA-style fallback so direct file loads work
+  from = "/*"
+  to = "/index.html"
+  status = 200

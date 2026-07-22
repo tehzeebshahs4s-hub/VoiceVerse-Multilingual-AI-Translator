@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>🗣️ Voice Translator</h1>
+      <p class="subtitle">Speak your language — hear it in theirs.</p>
+    </header>
+
+    <section class="controls">
+      <div class="lang-row">
+        <label>
+          From
+          <select id="sourceLang"></select>
+        </label>
+        <button id="swapBtn" class="swap" title="Swap languages">⇄</button>
+        <label>
+          To
+          <select id="targetLang"></select>
+        </label>
+      </div>
+    </section>
+
+    <section id="conversation" class="conversation">
+      <div class="empty-hint">Tap the microphone and speak — works on any device ✨<br><span style="font-size:0.8em;opacity:0.7">Speak, type, or 📎 upload an image / audio / video / PDF / document to translate.</span></div>
+    </section>
+
+    <section class="composer">
+      <input id="textInput" type="text" placeholder="Or type a message…" autocomplete="off" />
+      <button id="sendBtn" class="send" title="Translate typed text">➤</button>
+      <input id="fileInput" type="file" accept="audio/*,video/*,image/*,.pdf,.docx,.doc,.txt,.md,.csv,.json,.xml,.html,.rtf,.log,.yaml" hidden />
+      <button id="uploadBtn" class="upload" title="Upload image / audio / video / document">📎</button>
+      <button id="micBtn" class="mic" title="Press to speak">
+        <span class="mic-icon">🎤</span>
+      </button>
+    </section>
+
+    <div id="status" class="status"></div>
+
+    <details class="debug">
+      <summary>Diagnostics</summary>
+      <div id="debugLog" class="debug-log"></div>
+    </details>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

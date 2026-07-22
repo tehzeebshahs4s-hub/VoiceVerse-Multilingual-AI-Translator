@@ -1,0 +1,31 @@
+# ===== Secrets (NEVER commit) =====
+backend/.env
+plesk/api/config.php
+*.env
+
+# ===== Runtime / generated =====
+plesk/api/cache/
+# Argos Translate language packs (downloaded on demand)
+indexes/
+installed_packages/
+snapshots/
+# Node
+node_modules/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== Build / deploy artifacts =====
+_staging/
+*.traineddata
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
